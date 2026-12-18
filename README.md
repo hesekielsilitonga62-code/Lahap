@@ -6,6 +6,8 @@
 Versi desktop Qt Widgets dari desain web lahap: 50 restoran, peta ilustrasi
 interaktif, pencarian, pengurutan, serta fitur struktur data.
 
+> **Catatan:** Jika ingin langsung menjalankan aplikasi di Windows tanpa *build* di Qt, silakan unduh **`LahapResto-Windows.zip`** melalui menu [**Releases**](https://github.com/hesekielsilitonga62-code/Lahap/releases) di sebelah kanan, ekstrak seluruh isinya, lalu buka `LahapResto.exe`.
+
 ## Cara build
 
 Butuh **Qt 6** (disarankan 6.5+) atau Qt 5.15, dan kompiler C++17.
