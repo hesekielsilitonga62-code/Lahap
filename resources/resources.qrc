@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>food-sprite.png</file>
+        <file>fonts/PlusJakartaSans.ttf</file>
+    </qresource>
+</RCC>
