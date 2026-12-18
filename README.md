@@ -1,3 +1,6 @@
+<img width="1920" height="1080" alt="LO VE" src="https://github.com/user-attachments/assets/569e547d-d744-40b9-8cff-8ccf7bfad05e" />
+
+
 # lahap — Aplikasi Pencarian Restoran (Qt / C++)
 
 Versi desktop Qt Widgets dari desain web lahap: 50 restoran, peta ilustrasi
